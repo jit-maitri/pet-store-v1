@@ -1,0 +1,18 @@
+{
+  "tips": {
+    "label": "MAD",
+    "excludeDefault": true,
+    "tips": [
+      "You decide, agents build: you approve the plan, judge bugs and release.",
+      "Every story is a bead: one role label, acceptance criteria, a PR that names it.",
+      "No PR merges until the reviewer agent approves it.",
+      "Each teammate works in its own git worktree, so they never step on each other.",
+      "The lead dispatches and reviews; it never writes code.",
+      "QA tests the acceptance criteria. A bug becomes a bead only when a person says it is real.",
+      "Only a person merges develop into main. That merge is the release.",
+      "Beads live in git (.beads/issues.jsonl), so the backlog survives restarts.",
+      "Standards skills (mad-*-standards) are the rules every agent loads for your stack."
+    ]
+  },
+  "verbs": { "mode": "replace", "verbs": ["Planning", "Briefing", "Building", "Reviewing", "Merging", "Testing", "Shipping"] }
+}

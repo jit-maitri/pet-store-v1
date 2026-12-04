@@ -1,0 +1,8 @@
+[
+  {"name": "Biscuit", "status": "available", "category": {"name": "Dogs"}},
+  {"name": "Luna", "status": "available", "category": {"name": "Cats"}},
+  {"name": "Clover", "status": "available", "category": {"name": "Rabbits"}},
+  {"name": "Pepper", "status": "pending", "category": {"name": "Birds"}},
+  {"name": "Mochi", "status": "pending", "category": {"name": "Cats"}},
+  {"name": "Rex", "status": "sold", "category": {"name": "Dogs"}}
+]

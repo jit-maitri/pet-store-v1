@@ -1,0 +1,6 @@
+.superpowers/
+node_modules/
+progress/checks/*.log
+test-results/
+playwright-report/
+progress/.statusline-cache*
