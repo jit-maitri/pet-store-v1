@@ -4,3 +4,4 @@ progress/checks/*.log
 test-results/
 playwright-report/
 progress/.statusline-cache*
+.claude/settings.local.json
